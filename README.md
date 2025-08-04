@@ -2,7 +2,7 @@
 **Universidad Adventista del Plata**
 
 ---
-test
+
 ## 📚 Sobre la Materia
 
 ¡Bienvenidos a **Paradigmas de Programación**! En esta materia vamos a explorar diferentes formas de pensar y resolver problemas a través de la programación. 
